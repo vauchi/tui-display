@@ -22,7 +22,7 @@ include:
   - project: 'vauchi/scripts'
     # The first ci-templates tag that knows cli-display and tui-display,
     # which this repository is renamed to (private#1233).
-    ref: ci-templates-v2026.11.31
+    ref: ci-templates-v2026.11.32
     file:
       - '/ci-templates/rust-base.yml'
       - '/ci-templates/allow-git.yml'
@@ -53,7 +53,7 @@ include:
       - '/ci-templates/domain-calls.yml'
 
 variables:
-  VAUCHI_SCRIPTS_REF: "ci-templates-v2026.11.31"
+  VAUCHI_SCRIPTS_REF: "ci-templates-v2026.11.32"
 
 stages:
   - auto-tag
@@ -479,4 +479,4 @@ check:pictogram-copies-current:
 lint:domain-calls:
   extends: .domain-calls-job
   variables:
-    VAUCHI_SCRIPTS_REF: "ci-templates-v2026.11.31"
+    VAUCHI_SCRIPTS_REF: "ci-templates-v2026.11.32"
