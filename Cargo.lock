@@ -769,8 +769,8 @@ checksum = "ca718471876992059f251e33aafc334346ada08042b7661dd1fe313a9bced557"
 
 [[package]]
 name = "vauchi-contract"
-version = "0.103.0"
-source = "git+https://gitlab.com/vauchi/contract.git?tag=v0.103.0#a59b922fe636acda6795fa97f3b777fcbbfd20a6"
+version = "0.105.0"
+source = "git+https://gitlab.com/vauchi/contract.git?tag=v0.105.0#1b8522a416de42cfe2075499ecd8e001e75572da"
 dependencies = [
  "serde",
  "serde_json",
@@ -780,7 +780,7 @@ dependencies = [
 
 [[package]]
 name = "vauchi-tui-display"
-version = "0.8.0"
+version = "0.9.0"
 dependencies = [
  "anyhow",
  "crossterm",
